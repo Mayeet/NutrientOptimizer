@@ -1,0 +1,142 @@
+{
+  "Energy (cal)": {
+    "minimum": 3000,
+    "maximum": null
+  },
+  "Total Fat (g)": {
+    "minimum": 70,
+    "maximum": null
+  },
+  "Saturated Fat (g)": {
+    "minimum": null,
+    "maximum": 20
+  },
+  "Total Carbohydrate (g)": {
+    "minimum": 375,
+    "maximum": null
+  },
+  "Total sugars (g)": {
+    "minimum": null,
+    "maximum": 30
+  },
+  "Dietary Fibre (g)": {
+    "minimum": 30,
+    "maximum": null
+  },
+  "Protein (g)": {
+    "minimum": 56,
+    "maximum": null
+  },
+  "Sodium (mg)": {
+    "minimum": 575,
+    "maximum": 2300
+  },
+  "Cholesterol (mg)": {
+    "minimum": null,
+    "maximum": 300
+  },
+  "Potassium (mg)": {
+    "minimum": 3500,
+    "maximum": null
+  },
+  "Calcium (mg)": {
+    "minimum": 1000,
+    "maximum": 2500
+  },
+  "Magnesium (mg)": {
+    "minimum": 400,
+    "maximum": 400
+  },
+  "Phosphorus (mg)": {
+    "minimum": 700,
+    "maximum": 4000
+  },
+  "Iron (mg)": {
+    "minimum": 8,
+    "maximum": 45
+  },
+  "Copper (mg)": {
+    "minimum": 0.9,
+    "maximum": 10
+  },
+  "Zinc (mg)": {
+    "minimum": 11,
+    "maximum": 40
+  },
+  "Chloride (mg)": {
+    "minimum": 2300,
+    "maximum": 3600
+  },
+  "Manganese (mg)": {
+    "minimum": 2.3,
+    "maximum": 11
+  },
+  "Selenium (µg)": {
+    "minimum": 55,
+    "maximum": 400
+  },
+  "Iodine (µg)": {
+    "minimum": 150,
+    "maximum": 1100
+  },
+  "Vitamin A [Retinol] (µg)": {
+    "minimum": 700,
+    "maximum": 3000
+  },
+  "Beta-Carotene (µg)": {
+    "minimum": null,
+    "maximum": 7000
+  },
+  "Total Vitamin A (µg)": {
+    "minimum": 700,
+    "maximum": 3000
+  },
+  "Vitamin D (µg)": {
+    "minimum": 15,
+    "maximum": 100
+  },
+  "Vitamin E (mg)": {
+    "minimum": 15,
+    "maximum": 1000
+  },
+  "Vitamin K1 (µg)": {
+    "minimum": 120,
+    "maximum": null
+  },
+  "Vitamin B1 (Thiamin) (mg)": {
+    "minimum": 1.2,
+    "maximum": null
+  },
+  "Vitamin B2 (Riboflavin) (mg)": {
+    "minimum": 1.3,
+    "maximum": null
+  },
+  "Vitamin B3 (Niacin) (mg)": {
+    "minimum": 16,
+    "maximum": 35
+  },
+  "Vitamin B6 (mg)": {
+    "minimum": 1.3,
+    "maximum": 100
+  },
+  "Vitamin B12 (µg)": {
+    "minimum": 2.4,
+    "maximum": null
+  },
+  "Folate (Vitamin B9) (µg)": {
+    "minimum": 400,
+    "maximum": 1000
+  },
+  "Vitamin B5 (Pantothenic Acid) (mg)": {
+    "minimum": 5,
+    "maximum": null
+  },
+  "Biotin (µg)": {
+    "minimum": 30,
+    "maximum": null
+  },
+  "Vitamin C (mg)": {
+    "minimum": 90,
+    "maximum": 2000
+  }
+}
